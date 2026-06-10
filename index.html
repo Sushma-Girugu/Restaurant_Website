@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie's Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <h2 class="logo">
+            🍴 Foodie's Restaurant
+        </h2>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#menu">Menu</a></li>
+
+            <li><a href="#reservation">Reservation</a></li>
+
+            <li><a href="#events">Events</a></li>
+
+            <li><a href="#reviews">Reviews</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <button id="darkBtn"
+        onclick="toggleDarkMode()">
+
+            🌙
+
+        </button>
+
+    </nav>
+
+</header>
+
+<section id="home" class="hero">
+
+    <h1>
+        Welcome to Foodie's Restaurant
+    </h1>
+
+    <p>
+        Experience delicious food and unforgettable dining moments.
+    </p>
+
+    <button onclick="goToMenu()">
+        Explore Menu
+    </button>
+
+</section>
+
+<section id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+
+        Foodie's Restaurant offers a variety of cuisines
+        prepared by experienced chefs using fresh ingredients.
+
+        Our mission is to provide a memorable dining
+        experience for every customer.
+
+    </p>
+
+</section>
+
+<section id="menu">
+
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <h3>🍕 Pizza</h3>
+            <p>Cheesy Margherita Pizza</p>
+            <span>₹299</span>
+        </div>
+
+        <div class="card">
+            <h3>🍔 Burger</h3>
+            <p>Double Patty Burger</p>
+            <span>₹199</span>
+        </div>
+
+        <div class="card">
+            <h3>🍝 Pasta</h3>
+            <p>White Sauce Pasta</p>
+            <span>₹249</span>
+        </div>
+
+        <div class="card">
+            <h3>🥤 Mocktail</h3>
+            <p>Fresh Fruit Mocktail</p>
+            <span>₹149</span>
+        </div>
+
+        <div class="card">
+            <h3>🥗 Salad</h3>
+            <p>Healthy Green Salad</p>
+            <span>₹179</span>
+        </div>
+
+        <div class="card">
+            <h3>🍰 Dessert</h3>
+            <p>Chocolate Lava Cake</p>
+            <span>₹220</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="reservation">
+
+    <h2>Table Reservation</h2>
+
+    <form id="reservationForm">
+
+        <input
+        type="text"
+        placeholder="Enter Name"
+        required>
+
+        <input
+        type="email"
+        placeholder="Enter Email"
+        required>
+
+        <input
+        type="date"
+        required>
+
+        <input
+        type="time"
+        required>
+
+        <input
+        type="number"
+        placeholder="Guests"
+        required>
+
+        <button type="submit">
+            Reserve Table
+        </button>
+
+    </form>
+
+</section>
+
+<section id="events">
+
+    <h2>Upcoming Events</h2>
+
+    <div class="event-card">
+
+        <h3>🎵 Live Music Night</h3>
+
+        <p>
+            Every Saturday | 7 PM
+        </p>
+
+    </div>
+
+    <div class="event-card">
+
+        <h3>🎂 Family Dinner Special</h3>
+
+        <p>
+            Every Sunday | 20% Discount
+        </p>
+
+    </div>
+
+</section>
+
+<section id="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review">
+
+        ⭐⭐⭐⭐⭐
+
+        <p>
+            Amazing food and service!
+        </p>
+
+        <strong>
+            - Rahul
+        </strong>
+
+    </div>
+
+    <div class="review">
+
+        ⭐⭐⭐⭐⭐
+
+        <p>
+            Best restaurant experience.
+        </p>
+
+        <strong>
+            - Priya
+        </strong>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📍 Mumbai, India</p>
+
+    <p>📞 +91 9876543210</p>
+
+    <p>✉️ foodies@example.com</p>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Foodie's Restaurant.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
